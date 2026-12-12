@@ -59,7 +59,7 @@ export default async function handler(req, res) {
     rows.sort((a, b) => b.date.localeCompare(a.date));
     res.setHeader(
       "Cache-Control",
-      "public, max-age=600, s-maxage=21600, stale-while-revalidate=86400",
+      "public, max-age=600, s-maxage=43200, stale-while-revalidate=86400",
     );
     res.status(200).json({ asOf, rows });
   } catch (e) {

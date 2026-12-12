@@ -9,7 +9,7 @@ Congressional stock disclosure explorer with a Vite and React frontend and a Ver
 - Use Node 22. Run `npm ci` and `npm run dev` for local development with the bundled snapshot.
 - Run `npm test` to check the score, price calculations and rolling window. Run `npm run build` for production.
 - Install Chromium with `npx playwright install chromium`. With the local app on port 5192, run `node scripts/smoke.mjs`. Pass a different base URL as the first argument to test another deployment.
-- Deploy with `npx vercel --prod`. The production app requests /api/trades, cached on Vercel for six hours with stale revalidation. If that request fails or times out, it loads the bundled data and shows its original date.
+- Deploy with `npx vercel --prod`. The production app requests /api/trades, cached on Vercel for 12 hours per cache region. The next request after expiry triggers revalidation and may receive cached data while the refresh runs. If that request fails or times out, it loads the bundled data and shows its original date.
 - Run `python3 scripts/refresh.py` with Python requests installed to refresh the bundled backup, identity map and portraits before a new deployment. New members can appear in the live feed before their portraits are refreshed.
 
 ## Sources and limitations
