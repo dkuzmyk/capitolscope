@@ -1,0 +1,31 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 1024 } });
+page.on("pageerror", (e) => {
+  console.log(e);
+  process.exitCode = 1;
+});
+page.setDefaultTimeout(4000);
+await page.goto(process.argv[2] || "http://localhost:5192");
+await page.waitForSelector("tbody tr");
+await page.waitForTimeout(700);
+await page.screenshot({ path: "/tmp/dashboard.png" });
+await page.setViewportSize({ width: 390, height: 844 });
+await page.screenshot({ path: "/tmp/mobile.png", fullPage: true });
+const click = async (text) =>
+  page.getByText(text, { exact: true }).first().click();
+await click("3M");
+await click("Richard McCormick");
+await click("Simulate purchases");
+await page.locator("input[type=number]").fill("3000");
+await click("Trades");
+await page.locator("input[type=search]").fill("JPM");
+await page.locator("tbody tr td:nth-child(2)").first().click();
+await click("Simulate buy");
+await click("Politicians");
+await page.locator(".star").first().click();
+await click("Watchlist (1)");
+await page.reload();
+await page.waitForSelector(".rank:not(.header)");
+console.log(await page.locator("body").evaluate((el) => el.scrollWidth));
+await browser.close();

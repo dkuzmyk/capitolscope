@@ -1,0 +1,442 @@
+{
+  "house_davidj_taylor": {
+    "name": "David J. Taylor",
+    "face": "T000490",
+    "party": "R"
+  },
+  "house_jake_auchincloss": {
+    "name": "Jake Auchincloss",
+    "face": "A000148",
+    "party": "D"
+  },
+  "house_mariaelvira_salazar": {
+    "name": "Maria Elvira Salazar",
+    "face": "S000168",
+    "party": "R"
+  },
+  "house_johnjmr_mcguire_iii": {
+    "name": "John J. McGuire III",
+    "face": "M001239",
+    "party": "R"
+  },
+  "house_daniel_goldman": {
+    "name": "Daniel S. Goldman",
+    "face": "G000599",
+    "party": "D"
+  },
+  "house_caroldevine_miller": {
+    "name": "Carol D. Miller",
+    "face": "M001205",
+    "party": "R"
+  },
+  "house_lloyd_doggett": {
+    "name": "Lloyd Doggett",
+    "face": "D000399",
+    "party": "D"
+  },
+  "house_mike_kelly": {
+    "name": "Mike Kelly",
+    "face": "K000376",
+    "party": "R"
+  },
+  "house_greg_steube": {
+    "name": "W. Gregory Steube",
+    "face": "S001214",
+    "party": "R"
+  },
+  "house_harriet_hageman": {
+    "name": "Harriet M. Hageman",
+    "face": "H001096",
+    "party": "R"
+  },
+  "house_debbie_dingell": {
+    "name": "Debbie Dingell",
+    "face": "D000624",
+    "party": "D"
+  },
+  "house_williamr_keating": {
+    "name": "William R. Keating",
+    "face": "K000375",
+    "party": "D"
+  },
+  "house_kevin_hern": {
+    "name": "Kevin Hern",
+    "face": "",
+    "party": "R"
+  },
+  "house_robertfor_onder": {
+    "name": "Robert F. Onder, Jr.",
+    "face": "O000177",
+    "party": "R"
+  },
+  "house_daniel_meuser": {
+    "name": "Daniel Meuser",
+    "face": "M001204",
+    "party": "R"
+  },
+  "house_ed_case": {
+    "name": "Ed Case",
+    "face": "C001055",
+    "party": "D"
+  },
+  "house_jennifer_mcclellan": {
+    "name": "Jennifer L. McClellan",
+    "face": "M001227",
+    "party": "D"
+  },
+  "house_thomash_kean": {
+    "name": "Thomas H. Kean, Jr.",
+    "face": "K000398",
+    "party": "R"
+  },
+  "house_michael_rulli": {
+    "name": "Michael A. Rulli",
+    "face": "R000619",
+    "party": "R"
+  },
+  "house_terria_sewell": {
+    "name": "Terri A. Sewell",
+    "face": "S001185",
+    "party": "D"
+  },
+  "house_steve_cohen": {
+    "name": "Steve Cohen",
+    "face": "C001068",
+    "party": "D"
+  },
+  "house_byron_donalds": {
+    "name": "Byron Donalds",
+    "face": "D000032",
+    "party": "R"
+  },
+  "house_jamesfrench_hill": {
+    "name": "J. French Hill",
+    "face": "H001072",
+    "party": "R"
+  },
+  "house_jonathan_jackson": {
+    "name": "Jonathan L. Jackson",
+    "face": "J000309",
+    "party": "D"
+  },
+  "house_richardw_allen": {
+    "name": "Rick W. Allen",
+    "face": "A000372",
+    "party": "R"
+  },
+  "house_gilbert_cisneros": {
+    "name": "Gilbert Ray Cisneros, Jr.",
+    "face": "C001123",
+    "party": "D"
+  },
+  "house_julie_johnson": {
+    "name": "Julie Johnson",
+    "face": "J000310",
+    "party": "D"
+  },
+  "house_david_kustoff": {
+    "name": "David Kustoff",
+    "face": "K000392",
+    "party": "R"
+  },
+  "house_nancy_pelosi": {
+    "name": "Nancy Pelosi",
+    "face": "P000197",
+    "party": "D"
+  },
+  "house_josh_gottheimer": {
+    "name": "Josh Gottheimer",
+    "face": "G000583",
+    "party": "D"
+  },
+  "house_roberte_latta": {
+    "name": "Robert E. Latta",
+    "face": "L000566",
+    "party": "R"
+  },
+  "house_pete_sessions": {
+    "name": "Pete Sessions",
+    "face": "S000250",
+    "party": "R"
+  },
+  "house_cleo_fields": {
+    "name": "Cleo Fields",
+    "face": "F000110",
+    "party": "D"
+  },
+  "senate_john_boozman": {
+    "name": "John Boozman",
+    "face": "B001236",
+    "party": "R"
+  },
+  "house_laurel_lee": {
+    "name": "Laurel M. Lee",
+    "face": "L000597",
+    "party": "R"
+  },
+  "house_richarddeandr_mccormick": {
+    "name": "Richard McCormick",
+    "face": "M001218",
+    "party": "R"
+  },
+  "house_rick_larsen": {
+    "name": "Rick Larsen",
+    "face": "L000560",
+    "party": "D"
+  },
+  "house_lisa_mcclain": {
+    "name": "Lisa C. McClain",
+    "face": "M001136",
+    "party": "R"
+  },
+  "senate_sheldon_whitehouse": {
+    "name": "Sheldon Whitehouse",
+    "face": "W000802",
+    "party": "D"
+  },
+  "house_sheri_biggs": {
+    "name": "Sheri Biggs",
+    "face": "B001325",
+    "party": "R"
+  },
+  "senate_a_mitchell": {
+    "name": "A. Mitchell",
+    "face": "",
+    "party": "R"
+  },
+  "house_scottscott_franklin": {
+    "name": "Scott Franklin",
+    "face": "F000472",
+    "party": "R"
+  },
+  "senate_alan_armstrong": {
+    "name": "Alan Armstrong",
+    "face": "",
+    "party": "R"
+  },
+  "house_thomash_kean_jr": {
+    "name": "Thomas H. Kean, Jr.",
+    "face": "K000398",
+    "party": "R"
+  },
+  "house_johnw_rose": {
+    "name": "John W. Rose",
+    "face": "R000612",
+    "party": "R"
+  },
+  "house_aprilmcclain_delaney": {
+    "name": "April McClain Delaney",
+    "face": "M001232",
+    "party": "D"
+  },
+  "senate_corya_booker": {
+    "name": "Cory A. Booker",
+    "face": "B001288",
+    "party": "D"
+  },
+  "house_jared_moskowitz": {
+    "name": "Jared Moskowitz",
+    "face": "M001217",
+    "party": "D"
+  },
+  "house_kellylouise_morrison": {
+    "name": "Kelly Morrison",
+    "face": "M001234",
+    "party": "D"
+  },
+  "house_tim_moore": {
+    "name": "Tim Moore",
+    "face": "M001236",
+    "party": "R"
+  },
+  "house_michaelpatrick_guest": {
+    "name": "Michael Guest",
+    "face": "G000591",
+    "party": "R"
+  },
+  "house_shri_thanedar": {
+    "name": "Shri Thanedar",
+    "face": "T000488",
+    "party": "D"
+  },
+  "house_christiand_menefee": {
+    "name": "Christian D. Menefee",
+    "face": "M001245",
+    "party": "D"
+  },
+  "senate_garyc_peters": {
+    "name": "Gary C. Peters",
+    "face": "P000595",
+    "party": "D"
+  },
+  "senate_thomash_tuberville": {
+    "name": "Tommy Tuberville",
+    "face": "T000278",
+    "party": "R"
+  },
+  "house_samt_liccardo": {
+    "name": "Sam T. Liccardo",
+    "face": "L000607",
+    "party": "D"
+  },
+  "house_jamesa_himes": {
+    "name": "James A. Himes",
+    "face": "H001047",
+    "party": "D"
+  },
+  "house_dan_newhouse": {
+    "name": "Dan Newhouse",
+    "face": "N000189",
+    "party": "R"
+  },
+  "house_daniel_crenshaw": {
+    "name": "Dan Crenshaw",
+    "face": "C001120",
+    "party": "R"
+  },
+  "house_debbie_wassermanschultz": {
+    "name": "Debbie Wasserman Schultz",
+    "face": "W000797",
+    "party": "D"
+  },
+  "house_robertj_wittman": {
+    "name": "Robert J. Wittman",
+    "face": "W000804",
+    "party": "R"
+  },
+  "house_virginia_foxx": {
+    "name": "Virginia Foxx",
+    "face": "F000450",
+    "party": "R"
+  },
+  "house_john_mcguire": {
+    "name": "John J. McGuire III",
+    "face": "M001239",
+    "party": "R"
+  },
+  "house_susie_lee": {
+    "name": "Susie Lee",
+    "face": "L000590",
+    "party": "D"
+  },
+  "house_ritchiejohn_torres": {
+    "name": "Ritchie Torres",
+    "face": "T000486",
+    "party": "D"
+  },
+  "house_greg_stanton": {
+    "name": "Greg Stanton",
+    "face": "S001211",
+    "party": "D"
+  },
+  "house_dwight_evans": {
+    "name": "Dwight Evans",
+    "face": "E000296",
+    "party": "D"
+  },
+  "house_matthewrobert_vanepps": {
+    "name": "Matt Van Epps",
+    "face": "V000139",
+    "party": "R"
+  },
+  "house_chip_roy": {
+    "name": "Chip Roy",
+    "face": "R000614",
+    "party": "R"
+  },
+  "house_tim_walberg": {
+    "name": "Tim Walberg",
+    "face": "W000798",
+    "party": "R"
+  },
+  "house_daniel_webster": {
+    "name": "Daniel Webster",
+    "face": "W000806",
+    "party": "R"
+  },
+  "house_sara_jacobs": {
+    "name": "Sara Jacobs",
+    "face": "J000305",
+    "party": "D"
+  },
+  "house_brian_babin": {
+    "name": "Brian Babin",
+    "face": "B001291",
+    "party": "R"
+  },
+  "house_valerie_hoyle": {
+    "name": "Val T. Hoyle",
+    "face": "H001094",
+    "party": "D"
+  },
+  "house_cliff_bentz": {
+    "name": "Cliff Bentz",
+    "face": "B000668",
+    "party": "R"
+  },
+  "house_elizabeth_fletcher": {
+    "name": "Lizzie Fletcher",
+    "face": "F000468",
+    "party": "D"
+  },
+  "house_lloydk_smucker": {
+    "name": "Lloyd Smucker",
+    "face": "S001199",
+    "party": "R"
+  },
+  "house_augustlee_pfluger_ii": {
+    "name": "August Lee Pfluger II",
+    "face": "",
+    "party": "R"
+  },
+  "house_mark_alford": {
+    "name": "Mark Alford",
+    "face": "A000379",
+    "party": "R"
+  },
+  "house_warren_davidson": {
+    "name": "Warren Davidson",
+    "face": "D000626",
+    "party": "R"
+  },
+  "house_thomas_suozzi": {
+    "name": "Thomas R. Suozzi",
+    "face": "S001201",
+    "party": "D"
+  },
+  "house_pramila_jayapal": {
+    "name": "Pramila Jayapal",
+    "face": "J000298",
+    "party": "D"
+  },
+  "house_julia_letlow": {
+    "name": "Julia Letlow",
+    "face": "L000595",
+    "party": "R"
+  },
+  "house_austin_scott": {
+    "name": "Austin Scott",
+    "face": "S001189",
+    "party": "R"
+  },
+  "house_roger_williams": {
+    "name": "Roger Williams",
+    "face": "W000816",
+    "party": "R"
+  },
+  "house_jamesd_jordan": {
+    "name": "Jim Jordan",
+    "face": "J000289",
+    "party": "R"
+  },
+  "house_lindat_sanchez": {
+    "name": "Linda T. Sanchez",
+    "face": "",
+    "party": "D"
+  },
+  "house_davidcheston_rouzer": {
+    "name": "David Rouzer",
+    "face": "R000603",
+    "party": "R"
+  }
+}
